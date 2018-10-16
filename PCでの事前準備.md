@@ -13,7 +13,7 @@ https://www.anaconda.com/download/
 
 ### Scrapy のインストール
 
-Windows版の方はスタートメニューからAnaconda>Anacondaコンソールでターミナルを起動、Mac、Linuxの方は通常にターミナルを開き、以下のコマンドで scarpyがインストールできます。
+Windows版の方はスタートメニューからAnaconda>Anacondaコンソールでターミナルを起動、Mac、Linuxの方は通常のターミナルを開き、以下のコマンドで scarpyがインストールできます。
 
 `conda install scrapy`
 
