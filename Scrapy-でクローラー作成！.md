@@ -174,3 +174,10 @@ class NpbJp(BasePortiaSpider):
 
 https://github.com/yoshinori-koide/npb2018
 
+## Mac OS X の要注意点
+
+Macでは「¥」キーで"¥"が打てますが、Pythonではバックスラッシュと"¥"は違います‼️
+
+Python の正規表現で使用するエスケープのバックスラッシュはこちらの"\"です。 alt+¥でバックスラッシュが打てますので覚えてください。
+
+alt + ¥で"\"です！！！！
